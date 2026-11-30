@@ -1,18 +1,5 @@
 [
   {
-    "title": "Pro Spatial Audio Touch-Control Earphones",
-    "price": "19.50",
-    "old_price": "39.00",
-    "category": "Audio & Music",
-    "badge": "BEST SELLER",
-    "rating": "4.8",
-    "reviews": "6,430",
-    "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=1200&q=80",
-    "buy_link": "https://www.aliexpress.com/w/wholesale-pro+wireless+bluetooth+touch+earbuds+charging+case.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
-    "description": "Featherlight ergonomic fit with smart touch controls, clear dual-mic voice pickup, and all-day pocket charging case.",
-    "tags": "#earbuds #dailycommute #podcastlife #techreview"
-  },
-  {
     "title": "Waterproof 360 Surround Bluetooth Speaker",
     "price": "26.50",
     "old_price": "53.00",
@@ -24,6 +11,19 @@
     "buy_link": "https://www.aliexpress.com/w/wholesale-portable+waterproof+bluetooth+speaker+deep+bass.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
     "description": "Take punchy 360-degree stereo sound to the beach, patio, or trails with IPX7 waterproof protection and 15-hour battery life.",
     "tags": "#bluetoothspeaker #outdoorgear #musicanywhere #beachvibes"
+  },
+  {
+    "title": "Ultrasonic Flame Aroma Diffuser & Humidifier",
+    "price": "20.99",
+    "old_price": "41.99",
+    "category": "Home Decor",
+    "badge": "HOME FAVORITE",
+    "rating": "4.9",
+    "reviews": "4,750",
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=1200&q=80",
+    "buy_link": "https://www.aliexpress.com/w/wholesale-flame+air+diffuser+humidifier+essential+oil.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
+    "description": "Blends fine ultrasonic mist with warm amber LED light to create a realistic, safe candle-flame effect in your bedroom.",
+    "tags": "#aromatherapy #homefragrance #relaxingvibes #modernhome"
   },
   {
     "title": "UV400 Polarized Retro Designer Sunglasses",
@@ -39,17 +39,17 @@
     "tags": "#eyewearfashion #summerstyle #mensaccessories #womensfashion"
   },
   {
-    "title": "Studio Wireless Over-Ear ANC Headphones",
-    "price": "28.99",
-    "old_price": "57.99",
-    "category": "Audio & Music",
-    "badge": "BEST VALUE",
+    "title": "Ultra-Slim AMOLED Fitness Smartwatch Pro",
+    "price": "31.99",
+    "old_price": "63.99",
+    "category": "Smartwatches",
+    "badge": "TOP TREND",
     "rating": "4.9",
-    "reviews": "4,310",
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&q=80",
-    "buy_link": "https://www.aliexpress.com/w/wholesale-wireless+active+noise+cancelling+over+ear+headphones.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
-    "description": "Block out background noise and focus in comfort with plush memory-foam cushions and 40 hours of wireless playback.",
-    "tags": "#headphones #studywithme #remotework #soundquality"
+    "reviews": "5,280",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80",
+    "buy_link": "https://www.aliexpress.com/w/wholesale-amoled+waterproof+fitness+smartwatch+heart+rate.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
+    "description": "Monitor daily steps, sleep quality, and heart rate on a bright edge-to-edge AMOLED display with 10-day battery endurance.",
+    "tags": "#smartwatch #wearabletech #fitnesstracker #everydaycarry"
   },
   {
     "title": "Breathable Ultra-Cushion Running Sneakers",
