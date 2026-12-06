@@ -1,18 +1,5 @@
 [
   {
-    "title": "Ultrasonic Flame Aroma Diffuser & Humidifier",
-    "price": "20.99",
-    "old_price": "41.99",
-    "category": "Home Decor",
-    "badge": "HOME FAVORITE",
-    "rating": "4.9",
-    "reviews": "4,750",
-    "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=1200&q=80",
-    "buy_link": "https://www.aliexpress.com/w/wholesale-flame+air+diffuser+humidifier+essential+oil.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
-    "description": "Blends fine ultrasonic mist with warm amber LED light to create a realistic, safe candle-flame effect in your bedroom.",
-    "tags": "#aromatherapy #homefragrance #relaxingvibes #modernhome"
-  },
-  {
     "title": "Ultra-Slim AMOLED Fitness Smartwatch Pro",
     "price": "31.99",
     "old_price": "63.99",
@@ -26,17 +13,17 @@
     "tags": "#smartwatch #wearabletech #fitnesstracker #everydaycarry"
   },
   {
-    "title": "UV400 Polarized Retro Designer Sunglasses",
-    "price": "16.99",
-    "old_price": "33.99",
-    "category": "Fashion & Style",
-    "badge": "STYLE PICK",
-    "rating": "4.9",
-    "reviews": "7,120",
-    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=1200&q=80",
-    "buy_link": "https://www.aliexpress.com/w/wholesale-uv400+polarized+vintage+sunglasses+unisex.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
-    "description": "Reduce road and water glare with high-definition polarized UV400 lenses set in lightweight classic frames.",
-    "tags": "#eyewearfashion #summerstyle #mensaccessories #womensfashion"
+    "title": "Magnetic Sport Strap Health Tracker Watch",
+    "price": "27.50",
+    "old_price": "55.00",
+    "category": "Smartwatches",
+    "badge": "READER FAVORITE",
+    "rating": "4.8",
+    "reviews": "3,190",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=1200&q=80",
+    "buy_link": "https://www.aliexpress.com/w/wholesale-smart+watch+bluetooth+call+fitness+tracker.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
+    "description": "Take Bluetooth calls directly from your wrist and track over 100 sport modes in a sleek waterproof aluminum body.",
+    "tags": "#watchcollector #techstyle #activelifestyle #smartgadgets"
   },
   {
     "title": "Breathable Ultra-Cushion Running Sneakers",
@@ -52,6 +39,32 @@
     "tags": "#runningcommunity #sneakerhead #comfortshoes #walkmore"
   },
   {
+    "title": "Anti-Theft Waterproof USB Travel Backpack",
+    "price": "28.50",
+    "old_price": "57.00",
+    "category": "Smart Living",
+    "badge": "TRAVEL ESSENTIAL",
+    "rating": "4.9",
+    "reviews": "4,180",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200&q=80",
+    "buy_link": "https://www.aliexpress.com/w/wholesale-anti+theft+waterproof+laptop+backpack+usb+charging.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
+    "description": "Organized padded compartments for laptops and cameras with concealed rear zippers and weather-resistant exterior.",
+    "tags": "#traveltips #digitalnomad #backpacklife #commutergear"
+  },
+  {
+    "title": "Pro Spatial Audio Touch-Control Earphones",
+    "price": "19.50",
+    "old_price": "39.00",
+    "category": "Audio & Music",
+    "badge": "BEST SELLER",
+    "rating": "4.8",
+    "reviews": "6,430",
+    "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=1200&q=80",
+    "buy_link": "https://www.aliexpress.com/w/wholesale-pro+wireless+bluetooth+touch+earbuds+charging+case.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
+    "description": "Featherlight ergonomic fit with smart touch controls, clear dual-mic voice pickup, and all-day pocket charging case.",
+    "tags": "#earbuds #dailycommute #podcastlife #techreview"
+  },
+  {
     "title": "Ergonomic Ultra-Light Wireless Gaming Mouse",
     "price": "23.99",
     "old_price": "47.99",
@@ -63,18 +76,5 @@
     "buy_link": "https://www.aliexpress.com/w/wholesale-lightweight+wireless+gaming+mouse+rechargeable+rgb.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
     "description": "Engineered for zero wrist fatigue with honeycomb lightweight shell, silent switches, and lag-free dual wireless connectivity.",
     "tags": "#pcsetup #workspacegoals #ergonomic #techgear"
-  },
-  {
-    "title": "Studio Wireless Over-Ear ANC Headphones",
-    "price": "28.99",
-    "old_price": "57.99",
-    "category": "Audio & Music",
-    "badge": "BEST VALUE",
-    "rating": "4.9",
-    "reviews": "4,310",
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200&q=80",
-    "buy_link": "https://www.aliexpress.com/w/wholesale-wireless+active+noise+cancelling+over+ear+headphones.html?sk=_c4Lh9g5v&aff_fsk=_c4Lh9g5v&aff_platform=portals-tool",
-    "description": "Block out background noise and focus in comfort with plush memory-foam cushions and 40 hours of wireless playback.",
-    "tags": "#headphones #studywithme #remotework #soundquality"
   }
 ]
